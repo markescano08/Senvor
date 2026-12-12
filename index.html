@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SENVOR | Intelligent Water Telemetry &amp; Control Solutions</title>
+  <meta name="description" content="SENVOR connected product family for water utilities — SENVOR RTU field telemetry, SENVOR CONTROL deepwell pump pressure control, and SENVOR NEXUS water network intelligence platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Preliminary Notice Bar -->
+  <div class="notice-bar" role="region" aria-label="Product status notice">
+    <div class="container notice-bar__inner">
+      <span class="notice-dot" aria-hidden="true"></span>
+      <p><strong>PRELIMINARY PRODUCT INFORMATION</strong> &bull; SUBJECT TO ENGINEERING VALIDATION</p>
+      <a href="#validation" class="notice-bar__link">Validation Scope &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SENVOR Home">
+        <img src="assets/senvor-logo.jpg" alt="SENVOR" class="brand__logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#rtu">SENVOR RTU</a>
+        <a href="#control">SENVOR CONTROL</a>
+        <a href="#nexus">SENVOR NEXUS</a>
+        <a href="#specs">Specifications</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#inquiry" class="btn btn--primary btn--sm">Request Consultation</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#rtu">01 &bull; SENVOR RTU</a>
+      <a href="#control">02 &bull; SENVOR CONTROL</a>
+      <a href="#nexus">03 &bull; SENVOR NEXUS</a>
+      <a href="#specs">Technical Specifications</a>
+      <a href="#inquiry" class="btn btn--primary">Request Engineering Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <div class="eyebrow">
+            <span class="eyebrow__pill">WATER UTILITY AUTOMATION</span>
+            <span>PRECISION &bull; CONNECTIVITY &bull; INTELLIGENCE</span>
+          </div>
+          <h1>Intelligent Water Telemetry &amp; Control Solutions</h1>
+          <p class="hero__lead">
+            A connected product family for water utilities &mdash; from solar-powered field telemetry and network intelligence to automated deepwell pump control.
+          </p>
+          <div class="hero__cta">
+            <a href="#ecosystem" class="btn btn--primary btn--lg">Explore Product Family</a>
+            <a href="#nexus-preview" class="btn btn--outline btn--lg">Interactive NEXUS Preview</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>Field Telemetry</dt>
+              <dd>4G + MQTT</dd>
+            </div>
+            <div>
+              <dt>Pump Automation</dt>
+              <dd>PID + VFD</dd>
+            </div>
+            <div>
+              <dt>On-Prem Capacity</dt>
+              <dd>100&ndash;150 DMAs</dd>
+            </div>
+            <div>
+              <dt>Reporting Interval</dt>
+              <dd>30s Default</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Connected Product Family Hero Visual -->
+        <div class="hero__visual" aria-label="SENVOR three-tier connected architecture overview">
+          <div class="family-stack">
+            <a href="#rtu" class="family-card">
+              <div class="family-card__head">
+                <span class="badge-num">01</span>
+                <span class="family-card__tag">Field Telemetry</span>
+              </div>
+              <div class="family-card__body">
+                <div class="family-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none">
+                    <rect x="20" y="30" width="28" height="36" rx="4" fill="#F8FAFC" stroke="#0B2545" stroke-width="2.5"/>
+                    <path d="M16 14L44 10L52 22L24 26L16 14Z" fill="#0284C7" stroke="#0B2545" stroke-width="2"/>
+                    <line x1="34" y1="24" x2="34" y2="30" stroke="#0B2545" stroke-width="3"/>
+                    <rect x="26" y="38" width="16" height="10" rx="2" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="1.5"/>
+                    <path d="M56 36C60 39 60 45 56 48M62 32C68 37 68 47 62 52" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>SENVOR RTU</h3>
+                  <p>Solar-powered 4G DMA telemetry unit for pulse flow &amp; 4&ndash;20 mA pressure.</p>
+                </div>
+              </div>
+            </a>
+
+            <a href="#control" class="family-card">
+              <div class="family-card__head">
+                <span class="badge-num">02</span>
+                <span class="family-card__tag">Pump Automation</span>
+              </div>
+              <div class="family-card__body">
+                <div class="family-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none">
+                    <rect x="14" y="18" width="40" height="46" rx="4" fill="#F8FAFC" stroke="#0B2545" stroke-width="2.5"/>
+                    <rect x="20" y="25" width="28" height="18" rx="2" fill="#0B2545"/>
+                    <rect x="23" y="28" width="14" height="12" rx="1" fill="#38BDF8"/>
+                    <circle cx="43" cy="34" r="3" fill="#22C55E"/>
+                    <rect x="20" y="48" width="12" height="10" rx="1.5" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+                    <rect x="58" y="22" width="10" height="42" rx="3" fill="#CBD5E1" stroke="#0B2545" stroke-width="2"/>
+                    <path d="M63 14V22" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>SENVOR CONTROL</h3>
+                  <p>Deepwell pump PID pressure regulation via PLC, HMI &amp; Variable Frequency Drive.</p>
+                </div>
+              </div>
+            </a>
+
+            <a href="#nexus" class="family-card family-card--accent">
+              <div class="family-card__head">
+                <span class="badge-num">03</span>
+                <span class="family-card__tag">Network Intelligence</span>
+              </div>
+              <div class="family-card__body">
+                <div class="family-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none">
+                    <rect x="12" y="18" width="44" height="32" rx="3" fill="#0B2545" stroke="#38BDF8" stroke-width="2"/>
+                    <rect x="16" y="22" width="36" height="24" rx="1.5" fill="#F0F9FF"/>
+                    <rect x="20" y="34" width="5" height="8" fill="#0EA5E9"/>
+                    <rect x="27" y="29" width="5" height="13" fill="#0284C7"/>
+                    <rect x="34" y="25" width="5" height="17" fill="#0B2545"/>
+                    <path d="M43 32L46 27L49 32" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M26 50H42L45 58H23L26 50Z" fill="#94A3B8"/>
+                    <rect x="58" y="30" width="12" height="28" rx="2" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                    <circle cx="64" cy="36" r="1.5" fill="#22C55E"/>
+                    <circle cx="64" cy="42" r="1.5" fill="#38BDF8"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>SENVOR NEXUS</h3>
+                  <p>Centralized on-premises monitoring, GIS mapping, reporting &amp; NRW analysis.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem Overview Section -->
+    <section class="section section--light" id="ecosystem">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-kicker">ENGINEERED FOR SMARTER WATER NETWORKS</span>
+          <h2>One Integrated Architecture from Field to Control Room</h2>
+          <p>
+            SENVOR combines field measurement, centralized visibility, and intelligent pumping control to support better-informed water utility operations. Click any stage below to inspect the signal and data path.
+          </p>
+        </div>
+
+        <div class="arch-interactive" id="archInteractive">
+          <div class="arch-steps" role="tablist" aria-label="SENVOR architecture stages">
+            <button class="arch-step is-active" role="tab" aria-selected="true" data-stage="field">
+              <span class="arch-step__num">Stage 01</span>
+              <strong>Field DMA &amp; Deepwell</strong>
+              <span>Pulse meters &amp; 4&ndash;20 mA pressure</span>
+            </button>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <button class="arch-step" role="tab" aria-selected="false" data-stage="edge">
+              <span class="arch-step__num">Stage 02</span>
+              <strong>RTU &amp; CONTROL Edge</strong>
+              <span>Industrial PLC, PID &amp; 4G Gateway</span>
+            </button>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <button class="arch-step" role="tab" aria-selected="false" data-stage="transport">
+              <span class="arch-step__num">Stage 03</span>
+              <strong>Telemetry &amp; Tunnel</strong>
+              <span>MQTT Integration &amp; Secure Routing</span>
+            </button>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <button class="arch-step" role="tab" aria-selected="false" data-stage="platform">
+              <span class="arch-step__num">Stage 04</span>
+              <strong>SENVOR NEXUS</strong>
+              <span>On-Prem Server, GIS &amp; NRW</span>
+            </button>
+          </div>
+
+          <div class="arch-detail" id="archDetail" role="tabpanel">
+            <!-- Populated by JS with initial fallback content -->
+            <div class="arch-detail__text">
+              <span class="arch-detail__badge">STAGE 01 &bull; INSTRUMENTATION LAYER</span>
+              <h3>Field Flow &amp; Pressure Acquisition</h3>
+              <p>Compatible pulse-output water meters capture instantaneous flow and cumulative volume, while industrial 4&ndash;20 mA pressure transmitters measure distribution and discharge pressure across remote District Metered Areas (DMAs) and pumping stations.</p>
+            </div>
+            <ul class="arch-detail__list">
+              <li><span>Flow Input:</span> High-speed counter (10 ms intended pulse width)</li>
+              <li><span>Pressure Input:</span> Industrial 4&ndash;20 mA analog loop</li>
+              <li><span>Primary Metrics:</span> Instantaneous flow, cumulative volume, pressure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 01: SENVOR RTU -->
+    <section class="section product-section" id="rtu">
+      <div class="container">
+        <div class="product-grid">
+          <div class="product-visual">
+            <div class="product-badge-row">
+              <span class="product-index">01</span>
+              <span class="product-type">WATER TELEMETRY UNIT</span>
+            </div>
+            <!-- Solar Pole-Mounted SENVOR RTU Product Visual -->
+            <div class="tech-diagram-card">
+              <div class="rtu-photo-stage">
+                <img src="assets/senvor-rtu.png" alt="SENVOR RTU solar pole-mounted water telemetry unit" class="rtu-photo" />
+              </div>
+              <div class="tech-diagram-caption">
+                <strong>Power Package:</strong> 100W solar panel &bull; 25.6V, 60Ah LiFePO4 battery (1.536 kWh nominal). Actual autonomy depends on the final load profile, solar conditions and charging design.
+              </div>
+            </div>
+          </div>
+
+          <div class="product-info">
+            <h2><img src="assets/senvor-rtu-logo.png" alt="SENVOR RTU" class="product-logo-title" /></h2>
+            <p class="product-subtitle">Reliable field intelligence for modern water networks.</p>
+            <p class="product-desc">
+              Designed for remote DMA locations, SENVOR RTU brings flow and pressure information from field instruments into a connected monitoring environment. Its solar-powered IP66 enclosure supports installations where local utility power may not be readily available.
+            </p>
+
+            <div class="pillar-grid">
+              <div class="pillar-card">
+                <h4>Flow &amp; Volume</h4>
+                <p>Pulse-based water meter acquisition via high-speed counter for instantaneous and cumulative flow information.</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Pressure Monitoring</h4>
+                <p>Industrial 4&ndash;20 mA pressure transmitter input via analog expansion module for distribution network visibility.</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Cellular Telemetry</h4>
+                <p>4G cellular IoT gateway with MQTT-compatible data integration (30s proposed default interval), subject to configuration.</p>
+              </div>
+            </div>
+
+            <div class="feature-chips" aria-label="SENVOR RTU key features">
+              <span>Industrial Programmable PLC</span>
+              <span>High-Speed Pulse Acquisition</span>
+              <span>4&ndash;20 mA Pressure Input</span>
+              <span>4G MQTT Telemetry</span>
+              <span>25.6V 60Ah LiFePO4 Backup</span>
+              <span>IP66 Pole-Mounted Enclosure</span>
+              <span>0&deg;C to +55&deg;C (Provisional)</span>
+            </div>
+
+            <div class="note-callout">
+              <strong>Engineering Validation Note:</strong> Solar autonomy, charge-controller rating, pulse acceptance limits (10 ms intended pulse width), and environmental ratings must be confirmed by component datasheets and complete-system testing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 02: SENVOR CONTROL -->
+    <section class="section section--tinted product-section" id="control">
+      <div class="container">
+        <div class="product-grid product-grid--reverse">
+          <div class="product-info">
+            <div class="product-badge-row">
+              <span class="product-index">02</span>
+              <span class="product-type">DEEPWELL PUMP PRESSURE CONTROL SYSTEM</span>
+            </div>
+            <h2><img src="assets/senvor-control-logo.png" alt="SENVOR CONTROL" class="product-logo-title" /></h2>
+            <p class="product-subtitle">Stable discharge pressure. Smarter deepwell pump operation.</p>
+            <p class="product-desc">
+              Specifically designed for deepwell submersible pump applications. An industrial 4&ndash;20 mA pressure transmitter provides continuous feedback to the PLC controller, which uses automatic PID regulation to adjust pump speed through a Variable Frequency Drive (VFD) and maintain the operator&rsquo;s pressure setpoint.
+            </p>
+
+            <div class="pillar-grid">
+              <div class="pillar-card">
+                <h4>Automatic PID Control</h4>
+                <p>Operator-adjustable discharge pressure setpoint with closed-loop VFD frequency speed control.</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Local &amp; Remote Modes</h4>
+                <p>Industrial HMI operation supporting Automatic, Manual, and supported Remote functions.</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Expandable Design</h4>
+                <p>Single deepwell pump base configuration, expandable for multi-pump control subject to site design.</p>
+              </div>
+            </div>
+
+            <div class="protection-box">
+              <h4>Protection &amp; Alarm Monitoring</h4>
+              <p>
+                High / low discharge pressure &bull; Pressure transmitter failure &bull; Abnormal or no-flow condition &bull; VFD fault &bull; Controller-to-drive communication failure &bull; Motor protection &bull; Dry-run protection (where suitable sensing &amp; protective devices are installed).
+              </p>
+            </div>
+
+            <div class="note-callout">
+              <strong>Fail-Safe Continuity:</strong> Flow measurement supports operational monitoring; pressure feedback is the control variable for PID regulation. Local PLC pressure regulation remains functional independently of cellular connectivity.
+            </div>
+          </div>
+
+          <!-- Hardware Panel & Interactive PID Control Panel Simulator -->
+          <div class="product-visual">
+            <div class="control-hardware-card">
+              <div class="control-hardware-card__img">
+                <img src="assets/senvor-control-panel.png" alt="SENVOR CONTROL industrial deepwell pump control panel enclosure" />
+              </div>
+              <div class="control-hardware-card__info">
+                <span class="station-type">HARDWARE PANEL &bull; BASE CONFIGURATION</span>
+                <h4>Industrial PLC, HMI &amp; VFD Enclosure</h4>
+                <p>Floor-mounted control cabinet housing the PLC automation controller, cellular-enabled HMI touchscreen, and Variable Frequency Drive for deepwell submersible pump stations.</p>
+              </div>
+            </div>
+
+            <div class="hmi-simulator" aria-label="Interactive SENVOR CONTROL HMI simulation">
+              <div class="hmi-bezel">
+                <div class="hmi-topbar">
+                  <div class="hmi-brand">
+                    <span class="hmi-dot"></span>
+                    <strong>SENVOR CONTROL HMI</strong>
+                  </div>
+                  <span class="hmi-status" id="hmiModeBadge">AUTO &bull; PID ACTIVE</span>
+                </div>
+
+                <div class="hmi-screen">
+                  <div class="hmi-controls-row">
+                    <div class="hmi-mode-group" role="group" aria-label="Operating mode selector">
+                      <button type="button" class="mode-btn is-active" data-mode="AUTO">Automatic</button>
+                      <button type="button" class="mode-btn" data-mode="MANUAL">Manual</button>
+                      <button type="button" class="mode-btn" data-mode="REMOTE">Remote</button>
+                    </div>
+                    <span class="hmi-comm-tag">Modbus VFD &bull; 4G HMI</span>
+                  </div>
+
+                  <div class="hmi-gauges">
+                    <div class="hmi-metric-card">
+                      <span class="hmi-label">Discharge Pressure</span>
+                      <strong class="hmi-value" id="simPressure">4.20 <small>bar</small></strong>
+                      <span class="hmi-sub">Setpoint: <span id="simSetpointLabel">4.20</span> bar</span>
+                    </div>
+                    <div class="hmi-metric-card">
+                      <span class="hmi-label">VFD Frequency</span>
+                      <strong class="hmi-value hmi-value--cyan" id="simFreq">46.8 <small>Hz</small></strong>
+                      <span class="hmi-sub">PID Output Speed</span>
+                    </div>
+                    <div class="hmi-metric-card">
+                      <span class="hmi-label">Instantaneous Flow</span>
+                      <strong class="hmi-value" id="simFlow">84.5 <small>m&sup3;/h</small></strong>
+                      <span class="hmi-sub">Pulse Meter Monitor</span>
+                    </div>
+                  </div>
+
+                  <div class="hmi-slider-box">
+                    <div class="hmi-slider-head">
+                      <label for="setpointSlider" id="sliderLabel">Pressure Setpoint (PID Target)</label>
+                      <span class="mono" id="sliderReadout">4.20 bar</span>
+                    </div>
+                    <input type="range" id="setpointSlider" min="2.0" max="6.5" step="0.1" value="4.2" />
+                    <div class="hmi-slider-ticks">
+                      <span>2.0 bar</span>
+                      <span>4.2 bar</span>
+                      <span>6.5 bar</span>
+                    </div>
+                  </div>
+
+                  <div class="hmi-demand-row">
+                    <span>Simulated Network Demand:</span>
+                    <div class="demand-pills">
+                      <button type="button" class="demand-btn" data-demand="low">Low Night Flow</button>
+                      <button type="button" class="demand-btn is-active" data-demand="normal">Normal Day</button>
+                      <button type="button" class="demand-btn" data-demand="peak">Peak Demand</button>
+                    </div>
+                  </div>
+
+                  <div class="hmi-alarm-strip" id="hmiAlarmStrip">
+                    <span class="status-ok">&#9679;</span> No active faults &bull; Pressure transmitter (4&ndash;20 mA) healthy &bull; Local PLC regulation active
+                  </div>
+                </div>
+              </div>
+              <p class="sim-footnote">Interactive illustration of PID setpoint regulation. Actual VFD tuning and pump curves depend on site design and engineering validation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 03: SENVOR NEXUS -->
+    <section class="section" id="nexus">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="product-badge-row product-badge-row--center">
+            <span class="product-index">03</span>
+            <span class="product-type">WATER NETWORK INTELLIGENCE PLATFORM</span>
+          </div>
+          <h2><img src="assets/senvor-nexus-logo.png" alt="SENVOR NEXUS" class="product-logo-title product-logo-title--center" /></h2>
+          <p class="product-subtitle-lg">Centralized monitoring. Intelligent network analysis.</p>
+          <p>
+            A centralized water telemetry and analytics platform that consolidates field information into one operational view &mdash; supporting station monitoring, GIS mapping, historical data logging, operational reporting, and Non-Revenue Water (NRW) analysis.
+          </p>
+        </div>
+
+        <!-- 9 Software Modules Strip -->
+        <div class="modules-grid" aria-label="SENVOR NEXUS software modules">
+          <div class="module-pill"><strong>Overview</strong><span>Network operational summary</span></div>
+          <div class="module-pill"><strong>Stations</strong><span>Field station monitoring</span></div>
+          <div class="module-pill"><strong>Map</strong><span>Geographic DMA visualization</span></div>
+          <div class="module-pill"><strong>Data Log</strong><span>Historical data records</span></div>
+          <div class="module-pill"><strong>Trends</strong><span>Historical parameter analysis</span></div>
+          <div class="module-pill"><strong>Reporting</strong><span>Operational &amp; historical reports</span></div>
+          <div class="module-pill"><strong>NRW</strong><span>Water balance &amp; loss analysis</span></div>
+          <div class="module-pill"><strong>Settings / Admins</strong><span>System &amp; user administration</span></div>
+          <div class="module-pill"><strong>Login Logs</strong><span>User access audit records</span></div>
+        </div>
+
+        <!-- Interactive Dashboard Preview (Page 8 Views) -->
+        <div class="nexus-preview-shell" id="nexus-preview">
+          <div class="nexus-toolbar">
+            <div class="nexus-toolbar__title">
+              <span class="nexus-app-dot"></span>
+              <strong>SENVOR NEXUS &bull; Operational Interface Preview</strong>
+              <span class="sample-badge">Representative Sample Interface Data</span>
+            </div>
+            <div class="nexus-tabs" role="tablist" aria-label="SENVOR NEXUS dashboard views">
+              <button class="nexus-tab is-active" role="tab" aria-selected="true" data-view="live">Live Monitoring</button>
+              <button class="nexus-tab" role="tab" aria-selected="false" data-view="map">Station Map</button>
+              <button class="nexus-tab" role="tab" aria-selected="false" data-view="reporting">Reporting</button>
+              <button class="nexus-tab" role="tab" aria-selected="false" data-view="nrw">NRW Analysis</button>
+            </div>
+          </div>
+
+          <div class="nexus-viewport">
+            <!-- View 1: Live Monitoring -->
+            <div class="nexus-view is-active" data-view-panel="live">
+              <div class="nexus-view-head">
+                <div>
+                  <h4>Live Monitoring &mdash; Station Cards</h4>
+                  <p>Real-time &amp; periodic telemetry for pressure, instantaneous flow, cumulative volume, and communication status.</p>
+                </div>
+                <span class="mono nexus-refresh">Interval: 30s &bull; 124/128 DMAs Online</span>
+              </div>
+              <div class="station-cards-grid">
+                <article class="station-card">
+                  <div class="station-card__top">
+                    <div>
+                      <span class="station-type">MAIN SOURCE / PUMPING</span>
+                      <h5>Main Station &mdash; North Well</h5>
+                    </div>
+                    <span class="status-pill status-pill--online">ONLINE</span>
+                  </div>
+                  <div class="station-metrics">
+                    <div><span>Pressure</span><strong>4.25 bar</strong></div>
+                    <div><span>Flow</span><strong>142.8 m&sup3;/h</strong></div>
+                    <div><span>Net Volume</span><strong>1,064.0 m&sup3;</strong></div>
+                  </div>
+                  <div class="station-card__foot">SENVOR CONTROL &bull; PID Auto &bull; 4G Connected</div>
+                </article>
+
+                <article class="station-card">
+                  <div class="station-card__top">
+                    <div>
+                      <span class="station-type">DMA 01 &bull; ZONE NORTH</span>
+                      <h5>DMA 01 &mdash; Poblacion</h5>
+                    </div>
+                    <span class="status-pill status-pill--online">ONLINE</span>
+                  </div>
+                  <div class="station-metrics">
+                    <div><span>Pressure</span><strong>3.18 bar</strong></div>
+                    <div><span>Flow</span><strong>58.4 m&sup3;/h</strong></div>
+                    <div><span>Total Volume</span><strong>482.5 m&sup3;</strong></div>
+                  </div>
+                  <div class="station-card__foot">SENVOR RTU &bull; 25.6V LiFePO4 (94%) &bull; MQTT</div>
+                </article>
+
+                <article class="station-card">
+                  <div class="station-card__top">
+                    <div>
+                      <span class="station-type">DMA 02 &bull; ZONE EAST</span>
+                      <h5>DMA 02 &mdash; San Isidro</h5>
+                    </div>
+                    <span class="status-pill status-pill--online">ONLINE</span>
+                  </div>
+                  <div class="station-metrics">
+                    <div><span>Pressure</span><strong>2.84 bar</strong></div>
+                    <div><span>Flow</span><strong>41.2 m&sup3;/h</strong></div>
+                    <div><span>Total Volume</span><strong>319.8 m&sup3;</strong></div>
+                  </div>
+                  <div class="station-card__foot">SENVOR RTU &bull; 100W Solar Charging &bull; MQTT</div>
+                </article>
+
+                <article class="station-card">
+                  <div class="station-card__top">
+                    <div>
+                      <span class="station-type">DMA 03 &bull; ZONE SOUTH</span>
+                      <h5>DMA 03 &mdash; Riverside</h5>
+                    </div>
+                    <span class="status-pill status-pill--warn">LOW PRESS.</span>
+                  </div>
+                  <div class="station-metrics">
+                    <div><span>Pressure</span><strong>1.45 bar</strong></div>
+                    <div><span>Flow</span><strong>26.9 m&sup3;/h</strong></div>
+                    <div><span>Total Volume</span><strong>198.2 m&sup3;</strong></div>
+                  </div>
+                  <div class="station-card__foot">SENVOR RTU &bull; Alarm Logged &bull; 30s Report</div>
+                </article>
+              </div>
+            </div>
+
+            <!-- View 2: Station Map -->
+            <div class="nexus-view" data-view-panel="map" hidden>
+              <div class="nexus-view-head">
+                <div>
+                  <h4>Station Map &mdash; Geographic Network Visualization</h4>
+                  <p>Interactive view of main pumping stations and remote DMA telemetry nodes across the distribution network.</p>
+                </div>
+                <span class="mono nexus-refresh">Click any station pin to inspect</span>
+              </div>
+              <div class="map-layout">
+                <div class="gis-canvas" role="img" aria-label="Sample geographic map of water stations">
+                  <svg viewBox="0 0 640 300" class="gis-svg">
+                    <rect width="640" height="300" rx="12" fill="#E2ECE9"/>
+                    <!-- River / Coastline & roads -->
+                    <path d="M0 210C140 190 210 250 350 225C470 205 540 155 640 175V300H0Z" fill="#BAE6FD" opacity="0.7"/>
+                    <path d="M40 70L240 120L460 95L600 130" stroke="#CBD5E1" stroke-width="5" fill="none"/>
+                    <path d="M180 20L240 120L290 240" stroke="#CBD5E1" stroke-width="4" fill="none"/>
+                    <!-- Distribution Trunk Lines -->
+                    <path d="M140 115L270 135L410 105M270 135L350 205" stroke="#0284C7" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+                  </svg>
+                  <button type="button" class="map-pin map-pin--main is-selected" style="left: 22%; top: 38%;" data-pin="main">
+                    <span>Main Station</span>
+                  </button>
+                  <button type="button" class="map-pin" style="left: 42%; top: 45%;" data-pin="dma1">
+                    <span>DMA 01</span>
+                  </button>
+                  <button type="button" class="map-pin" style="left: 64%; top: 34%;" data-pin="dma2">
+                    <span>DMA 02</span>
+                  </button>
+                  <button type="button" class="map-pin map-pin--alert" style="left: 55%; top: 68%;" data-pin="dma3">
+                    <span>DMA 03</span>
+                  </button>
+                </div>
+                <div class="map-inspector" id="mapInspector">
+                  <span class="station-type">SELECTED NODE</span>
+                  <h5>Main Station &mdash; North Well</h5>
+                  <p>SENVOR CONTROL Deepwell Pump Pressure System</p>
+                  <dl>
+                    <div><dt>Status</dt><dd>Online (4G HMI)</dd></div>
+                    <div><dt>Pressure</dt><dd>4.25 bar (PID Setpoint 4.20)</dd></div>
+                    <div><dt>Discharge Flow</dt><dd>142.8 m&sup3;/h</dd></div>
+                    <div><dt>Mode</dt><dd>Automatic PID</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 3: Reporting -->
+            <div class="nexus-view" data-view-panel="reporting" hidden>
+              <div class="nexus-view-head">
+                <div>
+                  <h4>Operational Reporting &mdash; Pressure &amp; Volume Discharge</h4>
+                  <p>Aggregated pressure averages, forward/reverse volume totals, and daily discharge reports.</p>
+                </div>
+                <span class="mono nexus-refresh">Period: Sample Daily Aggregation</span>
+              </div>
+              <div class="report-kpis">
+                <div class="report-kpi"><span>Avg Main Pressure</span><strong>4.18 bar</strong></div>
+                <div class="report-kpi"><span>Forward Volume</span><strong>1,064.0 m&sup3;</strong></div>
+                <div class="report-kpi"><span>Reverse Volume</span><strong>0.00 m&sup3;</strong></div>
+                <div class="report-kpi"><span>Net Discharge</span><strong>1,064.0 m&sup3;</strong></div>
+              </div>
+              <div class="bar-chart" aria-label="Sample hourly discharge volume chart">
+                <div class="bar-col"><div class="bar-fill" style="height: 48%"></div><span>04:00</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height: 82%"></div><span>08:00</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height: 74%"></div><span>12:00</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height: 68%"></div><span>16:00</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height: 90%"></div><span>20:00</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height: 40%"></div><span>00:00</span></div>
+              </div>
+            </div>
+
+            <!-- View 4: NRW Analysis -->
+            <div class="nexus-view" data-view-panel="nrw" hidden>
+              <div class="nexus-view-head">
+                <div>
+                  <h4>NRW Analysis &mdash; Water Balance &amp; Loss Assessment</h4>
+                  <p>Compares Main Meter bulk input against aggregated Substation / DMA consumption to quantify Non-Revenue Water.</p>
+                </div>
+                <span class="mono nexus-refresh">Water Balance View</span>
+              </div>
+              <div class="nrw-grid">
+                <div class="nrw-summary">
+                  <div class="nrw-stat">
+                    <span>Main Meter Input</span>
+                    <strong>1,064.0 m&sup3;</strong>
+                  </div>
+                  <div class="nrw-stat">
+                    <span>Substation Metered Total</span>
+                    <strong>1,000.5 m&sup3;</strong>
+                  </div>
+                  <div class="nrw-stat nrw-stat--highlight">
+                    <span>Estimated Loss (NRW)</span>
+                    <strong>63.5 m&sup3; (5.97%)</strong>
+                  </div>
+                </div>
+                <div class="nrw-bars">
+                  <div class="nrw-row">
+                    <span>Main Station Supply (100%)</span>
+                    <div class="progress-track"><div class="progress-bar progress-bar--navy" style="width: 100%"></div></div>
+                  </div>
+                  <div class="nrw-row">
+                    <span>DMA 01 + DMA 02 + DMA 03 Billed/Metered (94.0%)</span>
+                    <div class="progress-track"><div class="progress-bar progress-bar--cyan" style="width: 94%"></div></div>
+                  </div>
+                  <div class="nrw-row">
+                    <span>Unaccounted / NRW Variance (6.0%)</span>
+                    <div class="progress-track"><div class="progress-bar progress-bar--amber" style="width: 18%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- On-Premises Server & Infrastructure Highlights (Page 7) -->
+        <div class="infra-banner">
+          <div class="infra-banner__left">
+            <span class="section-kicker">PROPOSED ON-PREMISES DEPLOYMENT</span>
+            <h3>Locally Hosted. Securely Routed.</h3>
+            <p>
+              SENVOR NEXUS is engineered for on-premises utility hosting supporting <strong>100&ndash;150 DMA stations</strong> (approximately 600&ndash;1,500 data points at 30-second reporting intervals). Remote dashboard access uses a domain-based secure tunnel &mdash; providing access routing directly to your local server, not public cloud hosting.
+            </p>
+          </div>
+          <div class="infra-specs-mini">
+            <div><span>Processor</span><strong>Intel Xeon-class (8&ndash;12 cores)</strong></div>
+            <div><span>Memory</span><strong>64GB ECC RAM (exp. to 128GB)</strong></div>
+            <div><span>System / Historical</span><strong>1TB SSD + 2&times;4TB RAID 1 HDD</strong></div>
+            <div><span>Retention &amp; UPS</span><strong>10-Year Target &bull; 3kVA Online UPS</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Technical Specifications Explorer -->
+    <section class="section section--light" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">TECHNICAL &amp; FUNCTIONAL CHARACTERISTICS</span>
+          <h2>Preliminary Product Specifications</h2>
+          <p>Review detailed hardware, I/O, communication, control, and server parameters across the SENVOR product family.</p>
+        </div>
+
+        <div class="specs-controls">
+          <div class="specs-tabs" role="tablist" aria-label="Specification categories">
+            <button class="specs-tab is-active" role="tab" aria-selected="true" data-spec-tab="rtu">01 &bull; SENVOR RTU</button>
+            <button class="specs-tab" role="tab" aria-selected="false" data-spec-tab="control">02 &bull; SENVOR CONTROL</button>
+            <button class="specs-tab" role="tab" aria-selected="false" data-spec-tab="nexus">03 &bull; NEXUS Platform</button>
+            <button class="specs-tab" role="tab" aria-selected="false" data-spec-tab="server">04 &bull; NEXUS Server Spec</button>
+          </div>
+          <div class="specs-search">
+            <label for="specFilterInput" class="sr-only">Filter specifications</label>
+            <input type="search" id="specFilterInput" placeholder="Filter parameter or spec (e.g. MQTT, PID, 4G, RAID)..." />
+          </div>
+        </div>
+
+        <div class="specs-table-wrap" id="specsContainer">
+          <!-- Rendered dynamically by app.js, with initial RTU markup for progressive enhancement -->
+          <noscript>Enable JavaScript to switch specification tabs interactively.</noscript>
+        </div>
+
+        <div class="validation-panel" id="validation">
+          <h3>Preliminary Information &amp; Engineering Validation Notice</h3>
+          <ul>
+            <li>Product specifications presented here are preliminary and must be confirmed against final selected components, site configuration, and complete-system testing.</li>
+            <li><strong>SENVOR RTU:</strong> Solar autonomy, charge-controller rating, pulse acceptance limits, and 0&deg;C to +55&deg;C environmental ratings require datasheet and system-test validation.</li>
+            <li><strong>SENVOR CONTROL:</strong> Multi-pump alternation, staging, destaging, fault changeover, and dry-run protection depend on final site design and protective instrumentation.</li>
+            <li><strong>SENVOR NEXUS:</strong> RAID 1 applies only to the historical 2&times;4TB HDD pair (4TB usable) and is not a backup. Maintain separate tested backups (e.g. dedicated NAS) and validate 10-year retention against the selected database engine and workload.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Consultation / Inquiry Form -->
+    <section class="section section--navy" id="inquiry">
+      <div class="container inquiry-grid">
+        <div class="inquiry-copy">
+          <span class="section-kicker section-kicker--light">SYSTEM ENGINEERING &amp; VALIDATION</span>
+          <h2>Plan Your Water Network Deployment</h2>
+          <p>
+            Looking to pilot a solar-powered DMA telemetry node, automate a deepwell pumping station, or size an on-premises SENVOR NEXUS server for your water utility? Share your network scope to request confirmed component datasheets and configuration engineering.
+          </p>
+          <ul class="inquiry-bullets">
+            <li>Component datasheet verification &amp; interface mapping</li>
+            <li>DMA telemetry &amp; solar autonomy sizing review</li>
+            <li>Deepwell VFD / PID control panel site engineering</li>
+            <li>On-premises NEXUS server &amp; secure tunnel architecture</li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm" novalidate>
+          <h3>Request Engineering Validation</h3>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="orgName">Water Utility / Organization *</label>
+              <input type="text" id="orgName" name="orgName" required placeholder="e.g., Metro Water District" />
+            </div>
+            <div class="form-field">
+              <label for="contactEmail">Work Email *</label>
+              <input type="email" id="contactEmail" name="contactEmail" required placeholder="engineer@utility.org" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="productInterest">Primary Solution Interest</label>
+              <select id="productInterest" name="productInterest">
+                <option value="Full SENVOR Family">Full SENVOR Connected Family</option>
+                <option value="SENVOR RTU">01 &bull; SENVOR RTU (Water Telemetry Unit)</option>
+                <option value="SENVOR CONTROL">02 &bull; SENVOR CONTROL (Deepwell Pump Control)</option>
+                <option value="SENVOR NEXUS">03 &bull; SENVOR NEXUS (Intelligence Platform)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="dmaCount">Estimated DMA / Station Count</label>
+              <input type="text" id="dmaCount" name="dmaCount" placeholder="e.g., 25 DMAs, 4 Deepwells" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="projectNotes">Site &amp; Integration Requirements</label>
+            <textarea id="projectNotes" name="projectNotes" rows="3" placeholder="Existing pulse meters, 4-20 mA pressure transmitters, VFD Modbus compatibility, or on-premises hosting details..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--cyan btn--full">Submit Engineering Request</button>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>SENVOR</strong>
+        <span>INTELLIGENT WATER TELEMETRY &amp; CONTROL SOLUTIONS</span>
+      </div>
+      <p class="footer-disclaimer">
+        PRELIMINARY PRODUCT INFORMATION &bull; SUBJECT TO ENGINEERING VALIDATION. Screens and sample metrics shown in the NEXUS preview are representative interface data.
+      </p>
+      <div class="footer-links">
+        <a href="#rtu">SENVOR RTU</a>
+        <a href="#control">SENVOR CONTROL</a>
+        <a href="#nexus">SENVOR NEXUS</a>
+        <a href="#specs">Specifications</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
